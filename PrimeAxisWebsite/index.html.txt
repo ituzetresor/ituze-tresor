@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Axis Developments | Modern Infrastructure Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- STYLISH NAMECHEAP-INSPIRED NAVBAR -->
+    <header class="nc-header">
+        <div class="container header-flex">
+            <a href="index.html" class="logo">Prime<span>Axis</span></a>
+            <nav class="nc-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="gallery.html">Gallery Showroom</a></li>
+                    <li><a href="#contact" class="btn-outline">Sign In</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BIG TECH-STYLE HERO WITH CENTRAL ACTION BAR -->
+    <section class="nc-hero">
+        <div class="container">
+            <h1>Bring Your Big Ideas to Life</h1>
+            <p>High-precision engineering, geodetic land surveying, and luxury real estate execution.</p>
+            
+            <!-- The Iconic Namecheap Search/Interactive Bar -->
+            <div class="search-container">
+                <input type="text" placeholder="Enter your property district, project type, or keyword...">
+                <button class="btn-orange">Search Scope</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODERN WHITE-ON-GRAY CONTENT CARDS -->
+    <section id="services" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Enterprise Capabilities</h2>
+                <p>Everything you need to secure, evaluate, and scale your physical structural infrastructure.</p>
+            </div>
+
+            <div class="nc-grid">
+                <!-- Card 1 -->
+                <div class="nc-card">
+                    <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Geodetic Land Surveying</h3>
+                    <p>High-precision boundary tracking and detailed topographical analysis mapping across Rwanda.</p>
+                    <a href="gallery.html" class="btn-outline" style="width: 100%; text-align: center;">Explore Data</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="nc-card">
+                    <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>Turnkey Construction</h3>
+                    <p>Elite commercial development, civil foundation layouts, and modern architecture management.</p>
+                    <a href="gallery.html" class="btn-outline" style="width: 100%; text-align: center;">View Projects</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="nc-card">
+                    <div class="card-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>Certified Valuation</h3>
+                    <p>Rigorous financial appraisal solutions for corporate portfolios and investment assets.</p>
+                    <a href="gallery.html" class="btn-outline" style="width: 100%; text-align: center;">Check Valuation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLEAN COHESIVE FOOTER -->
+    <footer class="nc-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Core Operations</h4>
+                    <ul>
+                        <li><a href="#">Civil Engineering</a></li>
+                        <li>Topographical Surveys</li>
+                        <li>Luxury Interiors</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company Resources</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Security Infrastructure</a></li>
+                        <li><a href="#">Project Metrics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Support</h4>
+                    <ul>
+                        <li><a href="tel:+250786046242">(+250) 786 046 242</a></li>
+                        <li><a href="mailto:primeaxisdevelopments@gmail.com">primeaxisdevelopments@gmail.com</a></li>
+                    </ul>  <li><a href="mailto:ituzetresor123@gmail.com">ituzetresor123@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Prime Axis Developments. Inspired by premium web design frameworks.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

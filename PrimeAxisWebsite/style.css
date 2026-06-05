@@ -1,0 +1,303 @@
+/* --- NAMECHEAP INSPIRED DESIGN SYSTEM --- */
+:root {
+    --nc-dark-blue: #0b192f;   /* Trustworthy, deep tech navy */
+    --nc-orange: #ff6a00;      /* Energetic primary action orange */
+    --nc-orange-hover: #e05d00;
+    --nc-light-bg: #f5f7fa;    /* Ultra-clean soft gray background */
+    --nc-text-dark: #202e43;   /* Sharp, readable charcoal text */
+    --nc-text-muted: #627289;  /* Secondary text color */
+    --white: #ffffff;
+    --border-radius: 8px;
+    --font-stack: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-stack);
+    background-color: var(--white);
+    color: var(--nc-text-dark);
+    line-height: 1.5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* --- BUTTONS (Namecheap Style) --- */
+.btn-orange {
+    background-color: var(--nc-orange);
+    color: var(--white);
+    border: none;
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-orange:hover {
+    background-color: var(--nc-orange-hover);
+}
+
+.btn-orange:active {
+    transform: scale(0.98);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--nc-text-dark);
+    border: 2px solid #d1d8e0;
+    padding: 10px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+    border-color: var(--nc-text-dark);
+    background-color: rgba(32, 46, 67, 0.03);
+}
+
+/* --- HEADER / NAVIGATION --- */
+.nc-header {
+    background-color: var(--white);
+    border-bottom: 1px solid #eef2f6;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--nc-dark-blue);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--nc-orange);
+}
+
+.nc-nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 30px;
+}
+
+.nc-nav ul li a {
+    text-decoration: none;
+    color: var(--nc-text-dark);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nc-nav ul li a:hover {
+    color: var(--nc-orange);
+}
+
+/* --- BIG HERO SEARCH BANNER --- */
+.nc-hero {
+    background: linear-gradient(135deg, var(--nc-dark-blue) 0%, #172a45 100%);
+    color: var(--white);
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+}
+
+.nc-hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.nc-hero p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+    margin-bottom: 40px;
+}
+
+/* The Iconic Centralized Namecheap Search/Action Bar */
+.search-container {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 8px;
+    border-radius: var(--border-radius);
+    display: flex;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    color: var(--nc-text-dark);
+    outline: none;
+    border-radius: var(--border-radius) 0 0 var(--border-radius);
+}
+
+.search-container button {
+    border-radius: var(--border-radius);
+    padding: 0 35px;
+    font-size: 1.1rem;
+}
+
+/* --- FEATURED CARDS GRID --- */
+.features-section {
+    background-color: var(--nc-light-bg);
+    padding: 80px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    color: var(--nc-dark-blue);
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: var(--nc-text-muted);
+}
+
+.nc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.nc-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid #eef2f6;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nc-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    color: var(--nc-orange);
+    margin-bottom: 20px;
+}
+
+.nc-card h3 {
+    font-size: 1.3rem;
+    color: var(--nc-dark-blue);
+    margin-bottom: 12px;
+}
+
+.nc-card p {
+    color: var(--nc-text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* --- FOOTER --- */
+.nc-footer {
+    background-color: var(--nc-dark-blue);
+    color: var(--white);
+    padding: 60px 0 30px;
+    font-size: 0.9rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col h4 {
+    color: var(--white);
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: #92a1b6;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-col ul li a:hover {
+    color: var(--white);
+}
+
+.footer-bottom {
+    border-top: 1px solid #172a45;
+    padding-top: 30px;
+    text-align: center;
+    color: #627289;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+    .header-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nc-nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .nc-hero h1 {
+        font-size: 2.2rem;
+    }
+    .search-container {
+        flex-direction: column;
+        background: transparent;
+        box-shadow: none;
+        gap: 10px;
+    }
+    .search-container input {
+        border-radius: var(--border-radius);
+        text-align: center;
+        background: var(--white);
+    }
+    .search-container button {
+        padding: 15px;
+    }
+}
